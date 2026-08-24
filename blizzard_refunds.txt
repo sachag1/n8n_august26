@@ -1,0 +1,109 @@
+BLIZZARD ENTERTAINMENT - REFUND POLICY
+Reference information for customer support
+Source: https://www.blizzard.com/en-us/legal/58e4a812-afd0-4d47-b34d-d4fdf99e41cb/blizzard-refund-policy
+Policy last updated: July 8, 2024
+
+
+GENERAL PRINCIPLE
+
+Blizzard wants players to feel confident about what they buy on Battle.net.
+If a customer changes their mind about a recent purchase, or has not used the
+purchase yet, Blizzard will try to work with them on a refund.
+
+A refund is a request, not an automatic right. Meeting the conditions below
+means the request is eligible for review, not that it is already approved.
+
+
+REGIONS
+
+This policy applies worldwide except in Korea, Japan and mainland China.
+In those three regions, local consumer regulations apply instead.
+
+
+TIME LIMIT
+
+The general window to request a refund is 14 days from the date of purchase.
+This 14-day window applies to most purchase categories listed below.
+
+
+ELIGIBILITY BY TYPE OF PURCHASE
+
+Games and expansions
+  Refundable within 14 days if total playtime does not exceed 2 hours.
+  Once playtime passes 2 hours the purchase is considered used.
+
+Subscriptions (for example World of Warcraft game time)
+  Refundable within 14 days if the subscription time has not been used.
+  Subscription time lost during an account suspension cannot be refunded.
+  For a permanent account closure, or a suspension longer than 15 days,
+  Blizzard cancels upcoming recurring subscription payments.
+
+In-game items
+  Refundable within 14 days if the item is still unclaimed or unused.
+  Hearthstone products are excluded.
+  World of Warcraft Tokens are excluded.
+
+Virtual currency (for example Battle.net Balance top-ups)
+  Refundable within 14 days if the currency has not been spent.
+  Once any part of it is spent it is no longer refundable.
+
+Items bought WITH virtual currency
+  Generally not refundable. This includes Battle Passes, skins and other
+  cosmetic items purchased using in-game or virtual currency.
+
+Pre-purchases
+  Refundable at any time before the release date.
+  If the pre-purchase includes early access, the 2-hour playtime limit applies.
+
+Gifts
+  Refundable by the person who paid for the gift, within 14 days, and only
+  while the gift is still unclaimed by the recipient.
+
+
+WHAT IS NOT COVERED BY THIS POLICY
+
+Purchases made through a third-party retailer or platform are governed by that
+retailer's own refund policy, not by Blizzard's. This includes Amazon, Apple,
+Google Play, PlayStation Store, Xbox, Nintendo eShop and physical stores.
+The customer must contact that retailer directly.
+
+The Blizzard Gear Store (physical merchandise) has its own separate return and
+cancellation policy and is not covered here.
+
+
+HOW TO REQUEST A REFUND
+
+1. Go to the Blizzard Support site and sign in to the Battle.net account that
+   made the purchase.
+2. Select the relevant game, then find the order in the account's purchase
+   history.
+3. Submit the refund request from that order.
+
+Where the refund goes:
+  The money is returned to the original payment method used for the purchase.
+  If a refund to the original payment method is not possible, the amount is
+  credited as Battle.net Balance on the account instead.
+
+
+FREQUENT SITUATIONS
+
+"I bought an expansion and played 30 minutes, can I get a refund?"
+  Yes, this is under the 2-hour limit and within 14 days.
+
+"I bought an expansion 3 days ago and played 10 hours."
+  No, playtime is over the 2 hours allowed.
+
+"I bought game time 2 months ago and never used it."
+  No, the 14-day window has passed.
+
+"My account was suspended, can I get back the game time I lost?"
+  No, subscription time lost to a suspension is not refunded. If the suspension
+  is longer than 15 days, or the closure is permanent, upcoming recurring
+  payments are cancelled.
+
+"I topped up Battle.net Balance and bought a mount with it."
+  The Balance is no longer refundable because it was spent, and an item bought
+  with virtual currency is generally not refundable.
+
+"I bought the game on the PlayStation Store."
+  Blizzard cannot refund it. The request must go to Sony.
